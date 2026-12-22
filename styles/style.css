@@ -208,11 +208,21 @@
   gap: var(--page-gap);
 }
 
-.gallery__item_sunset { grid-area: sunset; }
-.gallery__item_ice-cream { grid-area: ice; }
-.gallery__item_tape { grid-area: tape; }
-.gallery__item_books { grid-area: books; }
-.gallery__item_street { grid-area: street; }
+.gallery__item_sunset {
+  grid-area: sunset;
+}
+.gallery__item_ice-cream {
+  grid-area: ice;
+}
+.gallery__item_tape {
+  grid-area: tape;
+}
+.gallery__item_books {
+  grid-area: books;
+}
+.gallery__item_street {
+  grid-area: street;
+}
 
 .gallery__item {
   display: block;
